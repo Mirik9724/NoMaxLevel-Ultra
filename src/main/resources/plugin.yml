@@ -1,0 +1,9 @@
+name: NoMaxLevel-Ultra
+version: '1.0.0'
+main: net.Mirik9724.noMaxLevelUltra.NoMaxLevelUltra
+api-version: '1.18'
+prefix: NoMaxLevel-Ultra
+load: STARTUP
+authors: [ Mirik9724 ]
+description: dfasgf
+website: d
